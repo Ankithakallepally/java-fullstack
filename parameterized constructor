@@ -1,0 +1,38 @@
+package com.employee;
+
+public class Emp {
+	String EmployeeName;
+	double sal;
+	String CompanyName;
+	{
+		System.out.println("Good Morning");
+	}
+	Emp(String EmployeeName,double sal,String CompanyName){
+		System.out.println("3 arg constructor called");
+		this.EmployeeName=EmployeeName;
+		this.sal=sal;
+         this.CompanyName=CompanyName;
+		
+		
+	}
+
+	public static void main(String[] args) {
+		System.out.println("Main method started");
+		
+Emp e=new Emp("Ankitha",10000,"HCL");
+e.EmpInfo();
+    Emp e1=new Emp("Adya",20000,"INFOSYS");
+    
+    e1.EmpInfo();
+    System.out.println("main method ended");
+
+	}
+	void EmpInfo(){
+	System.out.println("emp name:"+ EmployeeName);
+	System.out.println("emp sal:"+sal);
+	System.out.println("companyName:"+CompanyName);
+	
+		
+	}
+
+}
